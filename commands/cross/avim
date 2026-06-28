@@ -1,0 +1,3 @@
+#!/bin/bash
+# open all atcoder file in neovim
+vim -O main.py -c "rightbelow vsplit output.txt" -c "split input.txt" -c "wincmd t"

@@ -1,0 +1,11 @@
+#!/bin/bash
+# open tmp file in neovim
+# option is extension (e.g. $ tvim .md)
+
+ext="${1:-.txt}"
+tmpfile=$(mktemp /tmp/tmp.XXXXXX)
+mv "$tmpfile" "${tmpfile}${ext}"
+tmpfile="${tmpfile}${ext}"
+nvim "$tmpfile"
+rm "$tmpfile"
+

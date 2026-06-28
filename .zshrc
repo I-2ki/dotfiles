@@ -21,21 +21,6 @@ set -o vi
 
 alias vim="nvim"
 
-# open all atcoder file in neovim
-function avim() {
-  vim -O main.py -c "rightbelow vsplit output.txt" -c "split input.txt" -c "wincmd t"
-}
-
-# open tmp file in neovim
-# option is extension (e.g. $ tvim .md)
-function tvim() {
-  local ext="${1:-.txt}"
-  local tmpfile=$(mktemp /tmp/tmp.XXXXXX)
-  mv "$tmpfile" "${tmpfile}${ext}"
-  tmpfile="${tmpfile}${ext}"
-  nvim "$tmpfile"
-  rm "$tmpfile"
-}
 
 export MANPAGER="nvim +Man!"
 
