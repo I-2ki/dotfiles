@@ -3,6 +3,7 @@ vim.opt.clipboard = "unnamedplus"
 vim.api.nvim_set_keymap('i', 'jj', '<Esc>', { noremap = true, silent = true })
 vim.g.mapleader = " "
 
+-- leader + kで英単語の和訳を別ウィンドウにて表示
 local function lookup(word)
 	local result = vim.fn.system("dict" .. " ".. word) 
 
@@ -18,4 +19,17 @@ end
 vim.keymap.set('n', '<Leader>k', function()
 	lookup(vim.fn.expand('<cword>'))
 end)
+
+-- 補完関係
+vim.keymap.set("i", "<Tab>", function()
+  return vim.fn.pumvisible() == 1 and "<C-n>" or "<C-x><C-o>"
+end, { expr = true })
+
+vim.keymap.set("i", "<S-Tab>", function()
+  return vim.fn.pumvisible() == 1 and "<C-p>" or "<S-Tab>"
+end, { expr = true })
+
+vim.keymap.set("i", "<CR>", function()
+  return vim.fn.pumvisible() == 1 and "<C-y>" or "<CR>"
+end, { expr = true })
 
