@@ -22,15 +22,22 @@ end)
 
 -- 補完関係
 vim.keymap.set("i", "<Tab>", function()
-  return vim.fn.pumvisible() == 1 and "<C-n>" or "<C-x><C-o>"
+	if vim.snippet.active({ direction = 1 }) then
+		return "<Cmd>lua vim.snippet.jump(1)<CR>"
+	end
+	if vim.fn.pumvisible() == 1  then
+		return "<C-n>"
+	end
+	return "<C-x><C-o>"
 end, { expr = true })
 
 vim.keymap.set("i", "<S-Tab>", function()
-  return vim.fn.pumvisible() == 1 and "<C-p>" or "<S-Tab>"
+	return vim.fn.pumvisible() == 1 and "<C-p>" or "<S-Tab>"
 end, { expr = true })
 
 vim.keymap.set("i", "<CR>", function()
-  return vim.fn.pumvisible() == 1 and "<C-y>" or "<CR>"
+	return vim.fn.pumvisible() == 1 and "<C-y>" or "<CR>"
 end, { expr = true })
 
 vim.keymap.set('n', '<leader>e', vim.diagnostic.open_float)
+
