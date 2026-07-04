@@ -21,6 +21,8 @@ set -o vi
 
 alias vim="nvim"
 
-
 export MANPAGER="nvim +Man!"
 
+# shortcut
+alias ll="ls -l"
+alias la="ls -la"
