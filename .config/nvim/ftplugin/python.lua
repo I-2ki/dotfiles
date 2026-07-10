@@ -1,4 +1,4 @@
 vim.lsp.start({
-	name = "pylsp",
-	cmd = { "pylsp" },
+	name = "pyright",
+	cmd = { "pyright-langserver", "--stdio" },
 })
