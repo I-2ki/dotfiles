@@ -1,6 +1,8 @@
 vim.wo.number = true
 vim.opt.clipboard = "unnamedplus"
-vim.api.nvim_set_keymap('i', 'jj', '<Esc>', { noremap = true, silent = true })
+vim.keymap.set("i", "jj", "<Esc>", {})
+vim.keymap.set("n", "<C-j>", "<C-f>", {})
+vim.keymap.set("n", "<C-k>", "<C-b>", {})
 vim.g.mapleader = " "
 
 -- leader + kで英単語の和訳を別ウィンドウにて表示
