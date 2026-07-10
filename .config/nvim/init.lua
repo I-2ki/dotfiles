@@ -2,6 +2,7 @@ vim.wo.number = true
 vim.opt.clipboard = "unnamedplus"
 vim.api.nvim_set_keymap('i', 'jj', '<Esc>', { noremap = true, silent = true })
 vim.g.mapleader = " "
+vim.o.timeoutlen = 300
 
 -- leader + kで英単語の和訳を別ウィンドウにて表示
 local function lookup(word)
