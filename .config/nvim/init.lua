@@ -21,7 +21,7 @@ vim.keymap.set('n', '<Leader>k', function()
 end)
 
 -- 補完関係
-vim.keymap.set("i", "<Leader><Tab>", function()
+vim.keymap.set("i", "<Tab><Tab>", function()
 	if vim.snippet.active({ direction = 1 }) then
 		return "<Cmd>lua vim.snippet.jump(1)<CR>"
 	end
