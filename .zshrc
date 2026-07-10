@@ -5,6 +5,7 @@ if [[ "$(uname)" == "Darwin" ]]; then
 	export PATH=$HOME/commands/mac:$PATH
 fi
 
+export PATH="$HOME/.local/bin:$PATH"
 export PATH="$HOME/.cargo/bin:$PATH"
 export PATH="$HOME/.elan/bin:$PATH"
 
