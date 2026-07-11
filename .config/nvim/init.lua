@@ -23,20 +23,18 @@ vim.keymap.set('n', '<Leader>k', function()
 end)
 
 -- 補完関係
-vim.keymap.set("i", "<Tab>", function()
+vim.keymap.set("i", "<C-f>", function()
 	if vim.snippet.active({ direction = 1 }) then
 		return "<Cmd>lua vim.snippet.jump(1)<CR>"
 	end
 	if vim.fn.pumvisible() == 1  then
 		return "<C-n>"
 	end
-	return "<Tab>"
+	return "<C-x><C-o>"
 end, { expr = true })
 
-vim.keymap.set("i", "<C-f>", "<C-x><C-o>", {})
-
-vim.keymap.set("i", "<S-Tab>", function()
-	return vim.fn.pumvisible() == 1 and "<C-p>" or "<S-Tab>"
+vim.keymap.set("i", "<C-d>", function()
+	return vim.fn.pumvisible() == 1 and "<C-p>" or "<C-d>"
 end, { expr = true })
 
 vim.keymap.set("i", "<CR>", function()
