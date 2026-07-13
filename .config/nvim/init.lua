@@ -5,6 +5,9 @@ vim.keymap.set("n", "<C-j>", "<C-f>", {})
 vim.keymap.set("n", "<C-k>", "<C-b>", {})
 vim.g.mapleader = " "
 
+vim.api.nvim_set_hl(0, "NormalNC", { bg = "NONE" })
+vim.api.nvim_set_hl(0, "Normal", { bg = "NONE" })
+
 -- leader + kで英単語の和訳を別ウィンドウにて表示
 local function lookup(word)
 	local result = vim.fn.system("dict" .. " ".. word) 
