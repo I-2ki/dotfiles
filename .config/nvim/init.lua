@@ -49,3 +49,11 @@ vim.keymap.set('n', '<leader>e', vim.diagnostic.open_float)
 -- LEANツール
 vim.pack.add({ "https://github.com/Julian/lean.nvim" })
 require("lean").setup({ mappings = true })
+
+-- Tinymistを裏で起動
+vim.pack.add({
+  "https://github.com/chomosuke/typst-preview.nvim",
+})
+
+require("typst-preview").setup {}
+

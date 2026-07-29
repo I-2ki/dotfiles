@@ -27,3 +27,6 @@ export MANPAGER="nvim +Man!"
 # shortcut
 alias ll="ls -l"
 alias la="ls -la"
+
+export GOOGLE_GENERATIVE_AI_API_KEY="AQ.Ab8RN6L6_Ocy_Y_hGrQ5ZL5P4dW8zciZidT6rYEL3VDXT_eZTg"
+
