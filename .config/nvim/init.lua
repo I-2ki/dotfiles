@@ -57,3 +57,4 @@ vim.pack.add({
 
 require("typst-preview").setup {}
 
+vim.lsp.enable("tinymist")
