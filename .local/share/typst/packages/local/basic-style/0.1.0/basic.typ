@@ -1,4 +1,4 @@
-#let tpl(title: "", author: "", body) = {
+#let apply(title: "", author: "", body) = {
   set page(
     paper: "a4",
     margin: (x: 25mm, y: 25mm),
@@ -45,15 +45,15 @@
   show "、": ","
   show "。": "."
 
-  set align(center)
-  set text(size: 14pt, weight: "regular")
-  datetime.today().display("レポート最終更新日：[year]年[month]月[day]日")
-
   set text(size: 18pt)
   [#title]
 
   set text(size: 15pt, weight: "regular")
   [#author]
+
+  set align(center)
+  set text(size: 14pt, weight: "regular")
+  datetime.today().display("レポート最終更新日：[year]年[month]月[day]日")
 
   body
 }
