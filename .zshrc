@@ -11,6 +11,8 @@ export PATH="$HOME/.elan/bin:$PATH"
 
 export CPLUS_INCLUDE_PATH=$CPLUS_INCLUDE_PATH:/Users/sito/atcoder/include/
 
+export TYPST_PACKAGE_PATH=~/.local/share/typst/packages
+
 eval "$(/opt/homebrew/bin/brew shellenv)"
 
 # Python via uv
