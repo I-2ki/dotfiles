@@ -46,6 +46,16 @@ end, { expr = true })
 
 vim.keymap.set('n', '<leader>e', vim.diagnostic.open_float)
 
+vim.api.nvim_create_autocmd("LspAttach", {
+  callback = function(args)
+    local buf = args.buf
+    local opts = { buffer = buf }
+    vim.keymap.set("n", "gd", vim.lsp.buf.definition, opts)
+    vim.keymap.set("n", "K",  vim.lsp.buf.hover,      opts)
+    vim.keymap.set("n", "gr", vim.lsp.buf.references,  opts)
+  end,
+})
+
 -- LEANツール
 vim.pack.add({ "https://github.com/Julian/lean.nvim" })
 
@@ -59,5 +69,9 @@ vim.pack.add({
 })
 
 require("typst-preview").setup {}
+
+vim.lsp.config("tinymist", {
+	root_markers = { "typst.toml", ".git" },
+})
 
 vim.lsp.enable("tinymist")
