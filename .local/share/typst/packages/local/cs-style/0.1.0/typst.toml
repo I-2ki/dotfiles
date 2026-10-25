@@ -1,5 +1,5 @@
 [package]
-name = "basic-style"
+name = "cs-style"
 version = "0.1.0"
-entrypoint = "basic.typ"
+entrypoint = "cs.typ"
 
