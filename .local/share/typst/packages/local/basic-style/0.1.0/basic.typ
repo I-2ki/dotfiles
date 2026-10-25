@@ -43,7 +43,7 @@
     v(0.5em)
     text(size: 15pt, author)
     v(0.5em)
-    text(size: 14pt, datetime.today().display("レポート最終更新日：[year]年[month]月[day]日"))
+    text(size: 14pt, datetime.today().display("最終更新日：[year]年[month]月[day]日"))
   })
 
   set align(left)
