@@ -10,3 +10,5 @@ vim.lsp.start({
 	cmd = { 'rust-analyzer' },
 	root_dir = vim.fs.root(0, {"Cargo.toml"}),
 })
+
+vim.lsp.enable('rustfmt')
