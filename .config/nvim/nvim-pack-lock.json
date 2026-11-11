@@ -1,0 +1,12 @@
+{
+  "plugins": {
+    "lean.nvim": {
+      "rev": "108592ebb16d57cbf84d994183327fe643dfa730",
+      "src": "https://github.com/Julian/lean.nvim"
+    },
+    "typst-preview.nvim": {
+      "rev": "1c2e19486397be1c580b560fc50ee36abe329c46",
+      "src": "https://github.com/chomosuke/typst-preview.nvim"
+    }
+  }
+}
