@@ -56,6 +56,13 @@ vim.api.nvim_create_autocmd("LspAttach", {
   end,
 })
 
+vim.api.nvim_create_autocmd('BufWritePre',{
+	buffer = vim.fn.bufnr(),
+	callback = function()
+		vim.lsp.buf.format({timeout_ms = 3000})
+	end,
+})
+
 -- LEANツール
 vim.pack.add({ "https://github.com/Julian/lean.nvim" })
 
