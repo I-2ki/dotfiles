@@ -130,7 +130,8 @@ esac
 export PATH=$HOME/.proto/tools/node/24.4.1/bin:$PATH
 
 # custom commands
-export PATH=$HOME/commands:$PATH
+export PATH=$HOME/commands/cross:$PATH
+
 if [[ "$(uname)" == "Darwin" ]]; then
 	export PATH=$HOME/commands/mac:$PATH
 fi
