@@ -153,3 +153,8 @@ export MANPAGER="nvim +Man!"
 shopt -s extglob   # -X のパターンで @(...) を使うために必要
 
 complete -o filenames -f -X '*.@(pdf|PDF)' nvim
+
+export VISUAL=nvim
+export EDITOR=nvim
+
+bind -m vi-insert '"jj": vi-movement-mode'
