@@ -157,4 +157,6 @@ complete -o filenames -f -X '*.@(pdf|PDF)' nvim
 export VISUAL=nvim
 export EDITOR=nvim
 
-bind -m vi-insert '"jj": vi-movement-mode'
+bind -m vi-insert '"jj": vi-movement-mode'  
+
+PS1='\w\$ '
