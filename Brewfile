@@ -1,3 +1,5 @@
+# Browser automation CLI for AI agents
+brew "agent-browser"
 # Cross-platform make
 brew "cmake"
 # DuckDuckGo from the terminal
@@ -12,6 +14,10 @@ brew "gzip"
 brew "neovim"
 # Create, run, and share large language models (LLMs)
 brew "ollama"
+# Extremely fast Python linter, written in Rust
+brew "ruff"
+# Experimental Rust compiler front-end for IDEs
+brew "rust-analyzer"
 # Organize software neatly under a single directory tree (e.g. /usr/local)
 brew "stow"
 # Display directories as trees (with optional color/HTML output)
