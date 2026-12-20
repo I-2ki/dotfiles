@@ -136,7 +136,7 @@ if [[ "$(uname)" == "Darwin" ]]; then
 	export PATH=$HOME/commands/mac:$PATH
 fi
 
-alias copy="xsel --clipboard"
+alias copy="wl-copy"
 
 export PATH="$HOME/.local/bin:$PATH"
 export PATH="$HOME/.cargo/bin:$PATH"
