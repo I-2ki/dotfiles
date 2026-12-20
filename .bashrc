@@ -138,8 +138,6 @@ fi
 
 alias copy="xsel --clipboard"
 
-eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv bash)"
-
 export PATH="$HOME/.local/bin:$PATH"
 export PATH="$HOME/.cargo/bin:$PATH"
 export PATH="$HOME/.elan/bin:$PATH"
