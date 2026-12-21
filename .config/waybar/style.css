@@ -1,0 +1,128 @@
+@define-color bg rgba(43, 48, 59, 0.75);
+@define-color accent #64727D;
+@define-color alert #f53c3c;
+
+* {
+    font-family: "0xProto Nerd Font", FontAwesome, Roboto, Helvetica, Arial, sans-serif;
+    font-size: 13px;
+    border: none;
+    border-radius: 0;
+}
+
+window#waybar {
+    background: transparent;
+    color: #ffffff;
+}
+
+window#waybar.hidden {
+    opacity: 0.2;
+}
+
+/* 全モジュール共通: 色と角丸 */
+.module {
+    background: @bg;
+    color: #ffffff;
+    border-radius: 10px;
+    padding: 0 10px;
+    margin: 4px 3px;
+}
+
+/* ワークスペース */
+#workspaces {
+    padding: 0 3px;
+}
+
+#workspaces button {
+    padding: 0 6px;
+    margin: 3px 1px;
+    background: transparent;
+    color: #ffffff;
+    border-radius: 8px;
+    box-shadow: none;
+}
+
+#workspaces button:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+#workspaces button.focused,
+#workspaces button.active {
+    background: @accent;
+}
+
+#workspaces button.urgent {
+    background: #eb4d4b;
+}
+
+/* 状態を知らせる色 */
+#battery.charging,
+#battery.plugged {
+    background: #26A65B;
+}
+
+#battery.critical:not(.charging) {
+    background: @alert;
+    animation: blink 0.5s steps(12) infinite alternate;
+}
+
+@keyframes blink {
+    to {
+        background: #ffffff;
+        color: #000000;
+    }
+}
+
+#network.disconnected,
+#wireplumber.muted,
+#mpd.disconnected,
+#power-profiles-daemon.performance {
+    background: @alert;
+}
+
+#temperature.critical,
+#tray > .needs-attention {
+    background: #eb4d4b;
+}
+
+#pulseaudio.muted,
+#mpd.stopped {
+    background: #5f6b6b;
+}
+
+#mpd.paused {
+    background: #51a37a;
+}
+
+#power-profiles-daemon.balanced {
+    background: #2980b9;
+}
+
+#power-profiles-daemon.power-saver {
+    background: #2ecc71;
+    color: #000000;
+}
+
+#idle_inhibitor.activated {
+    background: #ecf0f1;
+    color: #2d3436;
+}
+
+#scratchpad.empty {
+    background: transparent;
+}
+
+#pulseaudio:hover {
+    background: #a37800;
+}
+
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+}
+
+#custom-media {
+    min-width: 100px;
+}
