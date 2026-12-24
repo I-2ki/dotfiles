@@ -1,6 +1,5 @@
 vim.wo.number = true
 vim.opt.clipboard = "unnamedplus"
-vim.keymap.set("i", "jj", "<Esc>", {})
 vim.keymap.set("n", "<C-j>", "<C-f>", {})
 vim.keymap.set("n", "<C-k>", "<C-b>", {})
 vim.g.mapleader = " "
@@ -64,13 +63,15 @@ vim.api.nvim_create_autocmd('BufWritePre',{
 })
 
 -- LEANツール
-vim.pack.add({ "https://github.com/Julian/lean.nvim" })
+-- vim.packがバージョン古くて使えないので一時的にコメントアウト
+-- vim.pack.add({ "https://github.com/Julian/lean.nvim" })
 
 vim.g.lean_config = {
 	mappings = true,
 }
 
 -- Tinymistを裏で起動
+--[[
 vim.pack.add({
   "https://github.com/chomosuke/typst-preview.nvim",
 })
@@ -82,3 +83,4 @@ vim.lsp.config("tinymist", {
 })
 
 vim.lsp.enable("tinymist")
+--]]
